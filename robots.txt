@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ryg400-glitch.github.io/github.io/sitemap.xml

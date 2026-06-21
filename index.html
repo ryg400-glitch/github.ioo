@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="STILLFORM公式。静けさの中に、自分の形をつくる。学生の日常に馴染む、品のあるストリートウェア。" />
+    <meta name="keywords" content="STILLFORM, STILLFORM公式, スティルフォーム, ストリートウェア, Tシャツ" />
+    <meta name="author" content="STILLFORM" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://ryg400-glitch.github.io/github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="STILLFORM" />
+    <meta property="og:title" content="STILLFORM公式 — Quiet form, everyday" />
+    <meta property="og:description" content="静けさの中に、自分の形をつくる。品のあるストリートウェア。" />
+    <meta property="og:url" content="https://ryg400-glitch.github.io/github.io/" />
+    <meta property="og:image" content="https://ryg400-glitch.github.io/github.io/stillform-signature-tee.png" />
+    <title>STILLFORM公式 | Quiet form, everyday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">FIRST DROP / BLACK &amp; WHITE / COMING SOON</div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="STILLFORM トップへ">STILLFORM</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">MENU</button>
+      <nav id="nav" class="nav" aria-label="メインナビゲーション">
+        <a href="#collection">COLLECTION</a>
+        <a href="#about">ABOUT</a>
+        <a href="#notify">NOTIFY ME</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">01 / FIRST DROP</p>
+          <h1>QUIET<br />FORM.</h1>
+          <p class="hero-text">静けさの中に、<br />自分の形をつくる。</p>
+          <a class="button button-dark" href="#collection">VIEW THE DROP <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="STILLFORM black T-shirt design preview">
+          <img class="hero-design" src="stillform-signature-tee.png" alt="STILLFORM公式 Signature Teeの黒Tシャツ前後デザイン" />
+          <p class="art-caption">SIGNATURE TEE / FIRST DROP</p>
+        </div>
+      </section>
+
+      <section id="collection" class="collection section-lined">
+        <div class="section-heading">
+          <p class="eyebrow">02 / COLLECTION</p>
+          <h2>FIRST DROP</h2>
+          <p>必要なものだけを、まっすぐに。</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image product-black">
+              <div class="tee tee-black">
+                <div class="tee-collar"></div>
+                <span class="tee-line line-top"></span>
+                <span class="tee-wordmark">STILLFORM</span>
+                <span class="tee-line line-bottom"></span>
+              </div>
+            </div>
+            <div class="product-info">
+              <div><h3>SIGNATURE TEE</h3><p>BLACK / 6.5 OZ</p></div>
+              <span>¥5,900</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image product-white">
+              <div class="tee tee-white">
+                <div class="tee-collar"></div>
+                <span class="tee-line line-top"></span>
+                <span class="tee-wordmark">STILLFORM</span>
+                <span class="tee-line line-bottom"></span>
+              </div>
+            </div>
+            <div class="product-info">
+              <div><h3>SIGNATURE TEE</h3><p>WARM WHITE / 6.5 OZ</p></div>
+              <span>¥5,900</span>
+            </div>
+          </article>
+        </div>
+        <p class="collection-note">BLACK / WARM WHITE &nbsp;—&nbsp; MADE TO ORDER</p>
+      </section>
+
+      <section id="about" class="about section-lined">
+        <p class="eyebrow">03 / ABOUT</p>
+        <div class="about-content">
+          <h2>LESS NOISE.<br />MORE FORM.</h2>
+          <div>
+            <p>STILLFORMは、日常に馴染みながら、着る人の輪郭を少しだけ強くするストリートウェア。</p>
+            <p>目立つためではなく、自分らしく立つための一着をつくる。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="notify" class="notify">
+        <div>
+          <p class="eyebrow">04 / DROP ALERT</p>
+          <h2>FIRST TO KNOW.</h2>
+          <p>初回ドロップの日時と受注開始をお知らせします。</p>
+        </div>
+        <form class="notify-form" id="notify-form">
+          <label class="sr-only" for="email">メールアドレス</label>
+          <input id="email" name="email" type="email" placeholder="YOUR EMAIL ADDRESS" required />
+          <button class="button button-light" type="submit">NOTIFY ME <span>→</span></button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top">STILLFORM</a>
+      <p>© 2026 STILLFORM. ALL RIGHTS RESERVED.</p>
+      <a href="https://instagram.com" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+    </footer>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Brand",
+        "name": "STILLFORM",
+        "alternateName": "STILLFORM公式",
+        "url": "https://ryg400-glitch.github.io/github.io/",
+        "description": "静けさの中に、自分の形をつくる。品のあるストリートウェア。"
+      }
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
